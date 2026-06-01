@@ -1,0 +1,20 @@
+{
+  "name": "patrones-de-disenos",
+  "version": "1.0.0",
+  "description": "Análisis de los Problemas y Cómo los Solucionamos\r 1. El Sistema de Envíos Todopoderoso (SRP y OCP)\r Nuestra conclusión sobre el problema: La clase OrderService hace absolutamente de todo. Calcula el envío, cobra y manda el mail. Es una Clase Dios. Si el día de mañana cambia el precio del envío o la forma de cobro, hay que modificar esta misma clase, lo cual es un peligro (violación de SRP). Además, usa un montón de if / else con palabras fijas como standard o paypal. Si queremos agregar un nuevo método, como Envío con Drones, estamos obligados a meter otro else if. Eso rompe el principio de que el código debe estar cerrado a modificaciones pero abierto a extensiones (OCP).",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
